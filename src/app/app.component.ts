@@ -198,17 +198,17 @@ export class AppComponent {
     if (box.visible){
       return
     }
-    if (box.element == "x"){
-      this.tocar("explosion")
-      this.pulseBG(2)
-      this.onEndGame()
-      return
-    }
     if (box.flag == true){
       this.tocar("unflag")
       this.infosGame.flags++
       this.pulseBG(1)
       box.flag = false
+      return
+    }
+    if (box.element == "x"){
+      this.tocar("explosion")
+      this.pulseBG(2)
+      this.onEndGame()
       return
     }
     if (typeof box.element == 'number'){
