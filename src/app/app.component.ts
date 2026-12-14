@@ -318,7 +318,7 @@ export class AppComponent {
 
   startTime(){
     setTimeout(() => {
-      if (this.infosGame.minutes == 59){
+      if (this.infosGame.time.seconds == 59){
         this.infosGame.time.seconds = 0
         this.infosGame.time.minutes++
       } else {
