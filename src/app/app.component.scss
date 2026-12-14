@@ -96,8 +96,12 @@ main{
                 border: solid 1px #a362d8;
             }
 
-            input:focus{
+            input:not(.input-erro):focus{
                 border: solid 1px #140322;
+            }
+
+            .input-erro{
+                border: solid 1px #ff6767;
             }
         }
 
@@ -158,8 +162,8 @@ nav{
     left: 0px;
 
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    // align-items: center;
+    justify-content: center;
 
     padding: 0px 20px;
     width: 100%;
@@ -169,56 +173,66 @@ nav{
     border-bottom: solid 1px #a362d8;
     z-index: 100;
 
-    div{
+    .content{
         display: flex;
         align-items: center;
-        gap: 40px;
-    
-        p{
+        justify-content: space-between;
+
+        width: 100%;
+        max-width: 700px;
+        height: 100%;
+
+        div{
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 40px;
+        
+            p{
+                display: flex;
+                align-items: center;
+                gap: 10px;
 
-            color: #140322;
-            font-size: 13pt;
+                color: #140322;
+                font-size: 13pt;
 
-            .material-symbols-outlined {
-                font-variation-settings:
-                'FILL' 0,
-                'wght' 400,
-                'GRAD' 0,
-                'opsz' 48
+                .material-symbols-outlined {
+                    font-variation-settings:
+                    'FILL' 0,
+                    'wght' 400,
+                    'GRAD' 0,
+                    'opsz' 48
+                }
             }
         }
-    }
 
-    button{
-        position: relative;
-        top: -5px;
+        button{
+            position: relative;
+            top: -5px;
 
-        border: none;
-        outline: none;
+            border: none;
+            outline: none;
 
-        padding: 10px 35px;
+            padding: 10px 35px;
 
-        color: white;
-        // font-weight: 700;
-        font-size: 13pt;
-        background-color: #6e30a1;
-        cursor: pointer;
+            color: white;
+            // font-weight: 700;
+            font-size: 13pt;
+            background-color: #6e30a1;
+            cursor: pointer;
 
-        box-shadow: 0px 10px 0px #3a1657;
-    }
+            box-shadow: 0px 10px 0px #3a1657;
+        }
 
-    button:hover{
-        top: -8px;
-        background-color: #6a2e9b;
-        box-shadow: 0px 13px 0px #3a1657;
-    }
+        button:hover{
+            top: -8px;
+            background-color: #6a2e9b;
+            box-shadow: 0px 13px 0px #3a1657;
+        }
 
-    button:active{
-        top: 5px;
-        box-shadow: 0px 0px 0px #3a1657;
+        button:active{
+            top: 5px;
+            box-shadow: 0px 0px 0px #3a1657;
+        }
     }
 }
 

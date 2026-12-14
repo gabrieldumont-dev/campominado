@@ -108,6 +108,13 @@ export class AppComponent {
   }
 
   criarCampoMinado(){
+    if (this.alturaCampo < 2 || this.alturaCampo > 14){
+      return
+    }
+    if (this.larguraCampo < 2 || this.larguraCampo > 33){
+      return
+    }
+
     this.tocar("start")
     this.changesBG = 0
     this.configuraBG()

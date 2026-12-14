@@ -16,12 +16,12 @@
       }
       <div class="form">
         <div>
-          <label for="altura">Altura</label>
-          <input type="number" [(ngModel)]="alturaCampo" min="2" max="14">
+          <label for="altura">Altura<br>(mín: 2, máx: 14)</label>
+          <input type="number" [(ngModel)]="alturaCampo" min="2" max="14" [class.input-erro]="alturaCampo < 2 || alturaCampo > 14">
         </div>
         <div>
-          <label for="altura">Largura</label>
-          <input type="number" [(ngModel)]="larguraCampo" min="2" max="33">
+          <label for="altura">Largura<br>(mín: 2, máx: 33)</label>
+          <input type="number" [(ngModel)]="larguraCampo" min="2" max="33" [class.input-erro]="larguraCampo < 2 || larguraCampo > 33">
         </div>
       </div>
       <div class="btns">
@@ -40,13 +40,15 @@
   </div>
 
   <nav>
-    <div>
-      @if (infosGame.time){
-        <p>{{infosGame.flags}}<span class="material-symbols-outlined">flag_2</span></p>
-        <p>{{infosGame.time.minutes}}:{{numFormated(infosGame.time.seconds)}}<span class="material-symbols-outlined">schedule</span></p>
-      }
+    <div class="content">
+      <div>
+        @if (infosGame.time){
+          <p>{{infosGame.flags}}<span class="material-symbols-outlined">flag_2</span></p>
+          <p>{{infosGame.time.minutes}}:{{numFormated(infosGame.time.seconds)}}<span class="material-symbols-outlined">schedule</span></p>
+        }
+      </div>
+      <button (click)="onEndGame(); this.tocar('explosion')">Novo Jogo</button>
     </div>
-    <button (click)="onEndGame(); this.tocar('explosion')">Novo Jogo</button>
   </nav>
   <div class="game">
     <div class="bg">
