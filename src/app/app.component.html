@@ -3,18 +3,18 @@
     <div class="modal">
       <h1>
         @if (infosGame.time){
-          <!-- Nova tentativa<br><div><p>{{infosGame.flags}}<span class="material-symbols-outlined">flag_2</span></p><p>{{infosGame.time.minutes}}:{{numFormated(infosGame.time.seconds)}}<span class="material-symbols-outlined">schedule</span></p></div> -->
-          Nova tentativa
+          <div><p>{{infosGame.flags}}<span class="material-symbols-outlined">flag_2</span></p><p>{{infosGame.time.minutes}}:{{numFormated(infosGame.time.seconds)}}<span class="material-symbols-outlined">schedule</span></p></div>
+          <!-- Nova tentativa -->
         } @else {
           Novo jogo
         }
       </h1>
-      @if (infosGame.time){
+      <!-- @if (infosGame.time){
         <div class="dados">
           <p>{{infosGame.flags}}<span class="material-symbols-outlined">flag_2</span></p>
           <p>{{infosGame.time.minutes}}:{{numFormated(infosGame.time.seconds)}}<span class="material-symbols-outlined">schedule</span></p>
         </div>
-      }
+      } -->
       <div class="form">
         <div>
           <label for="altura">Altura<br>(mín: 2, máx: 14)</label>
@@ -32,7 +32,7 @@
       </div>
       <button (click)="criarCampoMinado()">
         @if (infosGame.time){
-          Tentar de novo
+          Jogar novamente
         } @else {
           Começar
         }
