@@ -36,7 +36,9 @@ main{
         max-width: 500px;
 
         background-color: #d9abff;
-        border: solid 1px #a362d8;
+        // box-sizing: content-box;
+        border: solid 5px #a362d8;
+        // outline: solid 10px #3a1657;
 
         transform: scale(1.05);
         transition: all 0.3s ease;
@@ -46,6 +48,17 @@ main{
             color: #140322;
             font-size: 17pt;
             font-weight: 500;
+
+            position: relative;
+            transform: translateY(calc(-50% - 30px)) rotate(2deg);
+            margin-bottom: 0px;
+            padding: 10px 35px;
+            color: white;
+            font-size: 13pt;
+            background-color: #6e30a1;
+            // box-sizing: content-box !important;
+            outline: solid 5px #a362d8;
+            // border: solid 5px #a362d8;
         }
 
         .dados{
@@ -93,15 +106,15 @@ main{
 
                 padding: 10px;
                 width: 100%;
-                border: solid 1px #a362d8;
+                border: solid 2px #a362d8;
             }
 
             input:not(.input-erro):focus{
-                border: solid 1px #140322;
+                border: solid 2px #140322;
             }
 
             .input-erro{
-                border: solid 1px #ff6767;
+                border: solid 2px #ff6767;
             }
         }
 
@@ -171,6 +184,7 @@ nav{
 
     background-color: #d9abff;
     border-bottom: solid 1px #a362d8;
+    border-bottom: solid 5px #a362d8;
     z-index: 100;
 
     .content{
