@@ -29,7 +29,7 @@ main{
         display: flex;
         align-items: center;
         flex-direction: column;
-        gap: 20px;
+        // gap: 20px;
 
         padding: 30px 20px;
         width: 100%;
@@ -49,16 +49,43 @@ main{
             font-size: 17pt;
             font-weight: 500;
 
-            position: relative;
+            // position: relative;
             transform: translateY(calc(-50% - 30px)) rotate(2deg);
             margin-bottom: 0px;
-            padding: 10px 35px;
+            padding: 12px 45px;
             color: white;
             font-size: 13pt;
-            background-color: #6e30a1;
+            background-color: #6a2e9b;
             // box-sizing: content-box !important;
             outline: solid 5px #a362d8;
             // border: solid 5px #a362d8;
+
+            min-width: fit-content;
+
+            div{
+                display: flex;
+                align-items: center;
+                gap: 30px;
+
+                margin-top: 20px;
+
+                p{
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    color: white;
+                    font-size: 15pt;
+
+                    .material-symbols-outlined {
+                        font-variation-settings:
+                        'FILL' 0,
+                        'wght' 400,
+                        'GRAD' 0,
+                        'opsz' 48
+                    }
+                }
+            }
         }
 
         .dados{
@@ -66,11 +93,20 @@ main{
             align-items: center;
             gap: 30px;
 
+            margin-bottom: 30px;
+            padding: 12px 45px;
+
+            background-color: #6a2e9b;
+            outline: solid 5px #a362d8;
+
+            transform: translateY(calc(-50% - 25px)) rotate(2deg);
+
             p{
                 display: flex;
                 align-items: center;
                 gap: 10px;
 
+                color: white;
                 font-size: 15pt;
 
                 .material-symbols-outlined {
@@ -87,6 +123,7 @@ main{
             display: flex;
             gap: 10px;
 
+            margin-bottom: 20px;
             width: 100%;
 
             div{
@@ -110,7 +147,7 @@ main{
             }
 
             input:not(.input-erro):focus{
-                border: solid 2px #140322;
+                border: solid 2px #6a2e9b;
             }
 
             .input-erro{
@@ -125,7 +162,7 @@ main{
         }
         
         > button{
-            margin-top: 30px;
+            margin-top: 70px;
         }
         
         button{
@@ -380,6 +417,16 @@ nav{
 
         .bomb:hover{
             background-color: #ff6767 !important;
+        }
+
+        .bomb-win{
+            color: #002b06;
+            // background-color: #a7db89 !important;
+            background-color: #a6d68b !important;
+        }
+
+        .bomb-win:hover{
+            background-color: #76da83 !important;
         }
 
         .flag{

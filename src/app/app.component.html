@@ -3,6 +3,7 @@
     <div class="modal">
       <h1>
         @if (infosGame.time){
+          <!-- Nova tentativa<br><div><p>{{infosGame.flags}}<span class="material-symbols-outlined">flag_2</span></p><p>{{infosGame.time.minutes}}:{{numFormated(infosGame.time.seconds)}}<span class="material-symbols-outlined">schedule</span></p></div> -->
           Nova tentativa
         } @else {
           Novo jogo
@@ -69,7 +70,8 @@
             <div  (click)="onClickBox(y, x)"
                   (contextmenu)="onClickFlagBox($event, y , x)"
                   [class.visible]="columns.visible"
-                  [class.bomb]="columns.visible && columns.element == 'x'"
+                  [class.bomb]="columns.visible && columns.element == 'x' && (!win)"
+                  [class.bomb-win]="columns.visible && columns.element == 'x' && (win)"
                   [class.flag]="columns.flag">
                 @if (columns.visible){
                   @if (columns.element == "x"){

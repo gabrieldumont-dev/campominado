@@ -32,6 +32,8 @@ export class AppComponent {
 
   time: boolean = false
 
+  win: boolean = false
+
   ngOnInit(){
     this.configuraBG()
     // this.criarCampoMinado()
@@ -116,6 +118,7 @@ export class AppComponent {
     }
 
     this.tocar("start")
+    this.win = false
     this.changesBG = 0
     this.configuraBG()
     this.modalOpen = false
@@ -294,6 +297,7 @@ export class AppComponent {
         }
       }
     }
+    this.win = true
     this.tocar("win")
     this.pulseBG(0)
     this.onEndGame()
